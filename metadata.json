@@ -1,0 +1,5 @@
+{
+  "name": "AI Audio Transcriber",
+  "description": "A web application that uses the Gemini API to transcribe audio files up to 20MB into Brazilian Portuguese text.",
+  "requestFramePermissions": []
+}
